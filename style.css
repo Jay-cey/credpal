@@ -1,0 +1,413 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+
+.hero{
+    height: 100vh;
+    background-color: #006df7;
+    color: white;  
+    padding: 0 10%;  
+}
+
+.hero nav{
+    justify-content: space-between;
+    /* width: 80%; */
+    display: flex;
+    padding-top: 45px;
+    display: flex;
+    align-items: center;
+    /* position: fixed; */
+}
+
+.logo{
+    width: 140px;
+    display: inline;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+.drop ul{
+    display: block;
+}
+
+.left, .right{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.first{
+    margin-top: 60px;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.text{
+    width: 55%;
+}
+
+.text p{
+    line-height: 1.5em;
+    font-size: 1.3em;
+}
+
+h1{
+    font-size: 4.2rem;
+}
+
+nav div a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 1.6rem;
+}
+
+.download{
+    padding: 13px 30px;
+    background-color: white;
+    border-radius: 18px;
+    border: none;
+    font-weight: 600;
+}
+
+svg{
+    display: inline;
+}
+
+.drop{
+    display: none;
+}
+
+li{
+    display: flex;
+    align-items: center;
+}
+
+.dropdown li{
+    display: block;
+    padding: 15px 15px;
+}
+
+.dropdown p{
+    margin: 3px;
+}
+
+.dropdown{
+    position: relative;
+    cursor: pointer;
+}
+
+.dropdown:hover .drop{
+    display: block;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 40px;
+    width: 300px;
+}
+
+.title{
+    color: black;
+}
+
+.detail{
+    color: gray;
+    font-size: small;
+}
+
+.phone{
+    width: 250px;
+}
+
+.hero-right{
+    position: relative;
+    display: grid;
+    justify-content: center;
+    width: 45%;
+}
+
+.abs{
+    position: absolute;
+}
+
+.one{
+    top: -5%;
+    right: 0%;
+    width: 320px;
+}
+.two{
+    left: 0%;
+    bottom: 50%;
+    width: 320px;
+}
+.three{
+    right: 0%;
+    bottom: 10%;
+    width: 320px;
+}
+
+.payment, .savings{
+    color: black;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 70%;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    height: 100vh;
+    gap: 40px;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.payment button, .savings button{
+    color: white;
+    background-color: #006df7;
+    border-radius: 30px;
+    padding: 15px 18px;
+    border: none;
+    width: 50%;
+    font-weight: bold;
+}
+
+.pay-text, .save-text{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    /* line-height: 2rem; */
+}
+
+.pay-text h2, .save-text h2{
+    font-size: 2.8rem;
+    margin: 0;
+}
+
+.pay-text p, .save-text p{
+    font-size: 1rem;
+    line-height: 1.8rem;
+    /* letter-spacing: 1px; */
+    font-family: monospace;
+}
+
+.img1, .img3{
+    width: 80%;
+}
+
+.img2{
+    width: 100%;
+}
+
+.img4{
+    width: 90%;
+}
+
+.cards{
+    width: 95%;
+    display: flex;
+    gap: 15px;
+    height: 90vh;
+}
+
+.cards img{
+    width: 60px;
+}
+
+.cards h4{
+    font-size: 2.2rem;
+    margin: 0;
+    line-height: 2.8rem;
+    margin-top: 20px;
+}
+
+.cards p{
+    font-size: 1rem;
+    line-height: 1.6em;
+    font-weight: 400;
+    font-family: monospace;
+}
+
+.cards>div{
+    box-sizing: content-box;
+    width: 25%;
+    height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px 40px;
+    box-sizing: border-box;
+    gap: 40px;
+}
+
+#card1{
+    background-color: #F6F0EF;
+    
+}
+
+#card2{
+    background-color: #F4F1F7;
+    padding: 40px, 20px;
+}
+
+#card3{
+    background-color: #E8F4FF;
+}
+
+#card4{
+    background-color: #EBF1FF;
+}
+
+.cards svg{
+    width: 20px;
+}
+
+.lmore{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: 600;
+}
+
+.call{
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    color: white;
+    background-color: #006df7;
+}
+
+.call h3{
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.call p{
+    font-size: 1.2em;
+    letter-spacing: .5px;
+    line-height: 2rem;
+}
+
+.call button{
+    margin-top: 50px;
+    padding: 15px 50px;
+    color: #006df7;
+    background-color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 35px;
+}
+
+aside{
+    position: fixed;
+    bottom: 50px;
+    display: grid;
+    grid-template-columns: 50% 30% 20%;
+    gap: 10px;
+    align-items: center;
+    justify-items: center;
+    background-color: white;
+    box-sizing: border-box;
+    padding: 20px 30px;
+    width: 45vw;
+    right: 3%;
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 0.625em 1.25em;
+}
+
+aside p{
+    font-size: smaller;
+    color: gray;
+}
+
+aside button{
+    padding: 15px 30px;
+    border-radius: 4px;
+    border: none;
+    color: white;
+    font-weight: 600;
+}
+
+#customize-btn{
+    background-color: #777e90;
+}
+
+#customize-btn:hover{
+    background-color: #9CA3AF;
+}
+
+#allow-btn{
+    background-color: #006df7;
+}
+
+#allow-btn:hover, .payment button:hover, .savings button:hover{
+    background-color: #274FED;
+}
+
+#reviews{
+    /* overflow-x: scroll; */
+    padding: 20px 50px;
+}
+
+#rev{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+#rev>div{
+    padding: 50px 40px;
+    background-color: #F9FAFB;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#rev p{
+    font-family: monospace;
+}
+
+.icon{
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    gap: 15px;
+    font-weight: 600;
+}
+
+#head{
+    text-align: center;
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#head h4{
+    margin: 0;
+    font-size: 3rem;
+}
+
+#head p{
+    margin: 0;
+    font-size: 2em;
+    color: gray;
+}
